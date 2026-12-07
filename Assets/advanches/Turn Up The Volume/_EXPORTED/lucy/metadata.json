@@ -1,0 +1,14 @@
+{
+    "sdkVersion": "1.0.0",
+    "title": "Lucy",
+    "description": "A cute floating figure of Lucy!",
+    "handheld_type": "flying",
+    "validation": {
+        "triangleCount": {
+            "max": 1000
+        },
+        "scale": 1.0,
+        "measuredTriangleCount": 960,
+        "measuredScale": 1.0
+    }
+}

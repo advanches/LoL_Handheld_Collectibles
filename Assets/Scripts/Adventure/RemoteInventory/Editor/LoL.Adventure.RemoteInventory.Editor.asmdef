@@ -1,0 +1,27 @@
+{
+    "name": "LoL.Adventure.RemoteInventory.Editor",
+    "rootNamespace": "LoL.RemoteInventoryAssets.Editor",
+    "references": [
+        "glTFast",
+        "glTFast.Export"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "LOL_REMOTE_INVENTORY_GLTFAST"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.cloud.gltfast",
+            "expression": "5.0.0",
+            "define": "LOL_REMOTE_INVENTORY_GLTFAST"
+        }
+    ],
+    "noEngineReferences": false
+}

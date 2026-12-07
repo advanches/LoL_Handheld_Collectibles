@@ -1,0 +1,2 @@
+Title: Lucy
+Description: A cute floating figure of Lucy!
